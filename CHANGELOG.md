@@ -27,6 +27,8 @@ into "[X.Y.Z] - YYYY-MM-DD", merge, then
 
 ### Fixed
 
+- Season numbers in underscore-separated names like `Dark_Harbor_Season_2_-_02.mkv` are now read.
+
 - With a tag in brackets in front, as in `[1080P][ABC-Raws][Dark Harbor][01].mkv`, a release
   group with a hyphen is no longer the title. Nor does a tag right behind the group hide the
   title, as in `[ABC-Raws][1080P][Dark Harbor][01].mkv`.

@@ -784,6 +784,22 @@
   season: 2
   episode: 22
 
+# Word-marked season numbers also appear in underscore-delimited release names.
+? "[Group]_Dark_Harbor_Season_2_-_02_[720p].mkv"
+? "[Group]_Dark_Harbor_Season_2_Ep02_[720p].mkv"
+? "[Group] Dark Harbor Season 2 - 02 [720p].mkv"
+: title: Dark Harbor
+  season: 2
+  episode: 2
+  release_group: Group
+  screen_size: 720p
+
+? Dark_Harbor_Season_2_-_02.mkv
+? Dark.Harbor.Season.2.-.02.mkv
+: title: Dark Harbor
+  season: 2
+  episode: 2
+
 # The number starts the second part of the title.
 ? "[Group] Paper Lantern Club - 100 Nights Walk - 05 [1080p].mkv"
 : title: Paper Lantern Club - 100 Nights Walk
